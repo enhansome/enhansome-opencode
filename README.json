@@ -15,11 +15,11 @@
             "id": 975734319,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T08:08:12Z",
-            "open_issues": 4122,
+            "last_commit": "2026-11-29T07:44:50Z",
+            "open_issues": 4137,
             "owner": "anomalyco",
             "repo": "opencode",
-            "stars": 229673,
+            "stars": 229868,
             "topics": []
           },
           "first_seen": "2026-08-28T11:35:42.880Z"
@@ -84,7 +84,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:13:31.278Z",
+    "last_updated": "2026-11-29T07:47:20.715Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
@@ -93,10 +93,10 @@
       "language": "JavaScript",
       "license": "CC0-1.0",
       "last_commit": "2026-11-13T11:55:29Z",
-      "open_issues": 62,
+      "open_issues": 64,
       "owner": "awesome-opencode",
       "repo": "awesome-opencode",
-      "stars": 11129,
+      "stars": 11140,
       "topics": []
     },
     "original_repository_sha": "c125252fe11f2021c58545e705d4f69d5c6092f0",
